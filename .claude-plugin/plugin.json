@@ -1,0 +1,7 @@
+{
+  "name": "coding-safety",
+  "description": "Prevents common coding errors: tuple unpacking mistakes, parameter mismatches, and stale documentation bugs. Enforces reading implementations before calling functions.",
+  "author": {
+    "name": "Akanksha Bindal"
+  }
+}
